@@ -42,6 +42,12 @@
 ---
 ## 📌 Projects
 
+🔹 Course project **"BankingSystem"**
+
+* 🧰 Language: Java
+* 🚀 Status: completed
+* 🔗 Link: https://github.com/PolinaSoroko/BankingSystem_4sem_Java.git
+
 🔹 Course project (fundamentals of algorithmization and programming) **"Development of a program for accounting for open vacancies of an IT company"**
 
 * 🧰 Language: C++
